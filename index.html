@@ -3,75 +3,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>aprendendo</title>
+    <meta name="description" content="Página de estudo em HTML5 com exemplos de textos, imagens, links e vídeo.">
+    <title>Aprendendo HTML5</title>
+    <style>
+        :root {
+            color-scheme: light;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background: #f4f7fb;
+            color: #1f2937;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem 3rem;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #2563eb);
+            color: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        section {
+            background: white;
+            padding: 1.25rem;
+            margin-top: 1.25rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+        }
+
+        h1, h2, h3, h4 {
+            color: #0f172a;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+            border-radius: 10px;
+            margin: 1rem 0;
+        }
+
+        figure {
+            margin: 1rem 0;
+        }
+
+        figcaption {
+            font-size: 0.95rem;
+            color: #6b7280;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .galeria {
+            display: grid;
+            gap: 1rem;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 560px;
+            height: 315px;
+            border: 0;
+            border-radius: 10px;
+        }
+    </style>
 </head>
 <body>
+    <main>
+        <header>
+            <h1>HTML5 – Vamos Programar!</h1>
+            <p>Esta página foi criada para praticar os principais conceitos aprendidos em HTML5, como estrutura, texto, imagens, links e mídia.</p>
+        </header>
 
-    <h1>HTML 5 – Vamos Programar!</h1> 
-    <h2>HTML 5 – Vamos Programar!</h2> 
-    <h3>HTML 5 – Vamos Programar!</h3> 
-    <h4>HTML 5 – Vamos Programar!</h4> 
-    <h5>HTML 5 – Vamos Programar!</h5> 
-    <h6>HTML 5 – Vamos Programar!</h6> 
-    
-    <h2>textos</h2>
+        <section>
+            <h2>O que aprendi</h2>
+            <p>Este projeto reúne exemplos básicos e um desafio final para mostrar como construir uma página web com diferentes elementos.</p>
+            <ul>
+                <li>Estrutura básica de um documento HTML</li>
+                <li>Títulos, parágrafos e listas</li>
+                <li>Inserção de imagens e links</li>
+                <li>Uso de vídeos e elementos semânticos</li>
+            </ul>
+        </section>
 
-    <h4>texto ximples</h4>
-    <p>Basicamente vou colocar aqui tudo que contem de ensinamento no material do curso de desenvolvimento de sistemas.</p>
+        <section>
+            <h2>Exemplos de textos</h2>
+            <p>Este é um <strong>texto em destaque</strong> e este outro é um <em>texto com ênfase</em>.</p>
+            <blockquote>“O computador veio para resolver problemas que ainda não tínhamos.”</blockquote>
+        </section>
 
-    <p>Já dizia o velho sábio: O computados veio para resolver os problemas que nós ainda não tinhamos.</p>
+        <section>
+            <h2>Imagens</h2>
+            <div class="galeria">
+                <figure>
+                    <img src="html.png" alt="Logo do HTML5">
+                    <figcaption>Imagem local salva na pasta do projeto.</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwfCjUHaceliw32T0XdZk_CylPrHBNcUxX94stKtamqQ&s=10" alt="Imagem externa de um terno em PNG">
+                    <figcaption>Imagem externa carregada pela internet.</figcaption>
+                </figure>
+            </div>
+        </section>
 
-    <h3>imagen baixada</h3>
+        <section>
+            <h2>Links</h2>
+            <p>Link abrindo em uma nova aba: <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Abrir o Google</a>.</p>
+            <p>Link abrindo na mesma aba: <a href="https://www.google.com" target="_self">Abrir o Google na mesma aba</a>.</p>
+        </section>
 
-    <p>imagem do html</p>
+        <section>
+            <h2>Vídeo</h2>
+            <p>Exemplo de vídeo incorporado em uma página web.</p>
+            <iframe src="https://www.youtube.com/embed/7m4KxdXHdhY" title="Vídeo de exemplo em HTML5" allowfullscreen></iframe>
+        </section>
 
-    <img src="html.png" alt="logo_html">
+        <section>
+            <h2>Desafio final do material</h2>
+            <article>
+                <h3>Uma Mente Brilhante</h3>
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwWMfj6lhIW13RdcraO4PlAiAinK7ockIsWzeM3DrR8Q&s=10" alt="Cartaz do filme Uma Mente Brilhante">
+                    <figcaption>Fonte: Filmow, 2013</figcaption>
+                </figure>
 
-    <p>com 800 por 800</p>
-    
-    <h3>png com endereço</h3>
+                <ul>
+                    <li><strong>Ano de produção:</strong> 2001</li>
+                    <li><strong>Dirigido por:</strong> Ron Howard</li>
+                    <li><strong>Duração:</strong> 135 minutos</li>
+                    <li><strong>Classificação:</strong> 12 anos</li>
+                    <li><strong>Gênero:</strong> Biografia e Drama</li>
+                    <li><strong>País de origem:</strong> EUA</li>
+                </ul>
 
-    <p>imagem de terno em png</p>
-
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwfCjUHaceliw32T0XdZk_CylPrHBNcUxX94stKtamqQ&s=10" alt="png_terno">
-
-    <h3>link com tag "a" </h3>
-
-    <p>adcionando links na pagina web</p>
-
-    <p>link com _blank (abrira uma nova aba do navegador )</p>
-
-    <a href="https://www.google.com" target="_blank">Link para google </a> 
-
-
-    <p>link com _self (abrira o link dentro da propria aba)</p>
-
-    <a href="https://www.google.com" target="_self">Link para google </a> 
-
-    <h3>adcionando videos na pagina web</h3>
-    <video controls>
-        <source src="https://www.youtube.com/watch?v=7m4KxdXHdhY">
-    </video>
-
-    <h2>desafio final do material</h2>
-
-    <h1>Uma mente brilhante</h1> 
-        <figure> 
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwWMfj6lhIW13RdcraO4PlAiAinK7ockIsWzeM3DrR8Q&s=10"> 
-        <figcaption>Fonte: (FILMOW,2013) </figcaption> 
-        </figure> 
-        <h2>Ano de produção: 2001</h2> 
-        <h2>Dirigido por: Ron Howard (I)</h2> 
-        <h2>Duração:135 minutos </h2> 
-        <h2>Classificação:12 - Não recomendado para menores de 12 anos</h2> 
-        <h2>Gênero: Biografia; Drama</h2> 
-        <h2>País de Origem:EUA</h2> 
-        <h2>Sinopse: </h2> 
-        <p> 
-            Uma Mente Brilhante é baseado no livro A Beautiful Mind: <br> 	A 
-        Biography of John Forbes Nash Jr., de Sylvia Nasar. O <br> 	filme conta a história real de John Nash que, aos 21 anos, <br> 	formulou um teorema que provou sua genialidade. Brilhante, <br> Nash  chegou  a  ganhar  o  Prêmio Nobel. Diagnosticado como <br> 	esquizofrênico pelos médicos, Nash enfrentou batalhas em <br> 	sua vida pessoal, lutando até o fim de sua vida.<br> </p> 
-
-
-
+                <h4>Sinopse</h4>
+                <p>
+                    Uma Mente Brilhante é baseado no livro A Beautiful Mind, de Sylvia Nasar. O filme conta a história real de John Nash, que, aos 21 anos, formulou um teorema que provou sua genialidade. Diagnosticado como esquizofrênico, Nash enfrentou grandes desafios pessoais ao longo da vida.
+                </p>
+            </article>
+        </section>
+    </main>
 </body>
 </html>
